@@ -1,0 +1,113 @@
+{
+  "purpose": "V8 unified oracle + Otsu/GHOST + RevIN baselines (review response)",
+  "protocol": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "oracle": "101 quantiles of test predictions with test labels; upper bound only",
+    "note": "oracle uses same representation as P2 (alpha selected by rule)"
+  },
+  "apps": {
+    "fridge": {
+      "pi_s": 0.3908,
+      "alpha": 1.0,
+      "test_pos": 3589,
+      "oracle_mean": 0.7451,
+      "oracle_std": 0.0016,
+      "oracle_all": [
+        0.7453,
+        0.7441,
+        0.7458,
+        0.7481,
+        0.7422,
+        0.7446,
+        0.7461,
+        0.7473,
+        0.7446,
+        0.7468,
+        0.7441,
+        0.7438,
+        0.7428,
+        0.7456,
+        0.746
+      ],
+      "otsu_mean": 0.6973,
+      "revin_mean": 0.3305,
+      "revin_std": 0.1663,
+      "p1_mean": 0.3638,
+      "p2_mean": 0.7062
+    },
+    "washer": {
+      "pi_s": 0.0391,
+      "alpha": 0.0,
+      "test_pos": 362,
+      "oracle_mean": 0.2919,
+      "oracle_std": 0.0063,
+      "oracle_all": [
+        0.288,
+        0.2902,
+        0.2947,
+        0.2925,
+        0.2925,
+        0.2857,
+        0.288,
+        0.2846,
+        0.306,
+        0.2925,
+        0.288,
+        0.2896,
+        0.3039,
+        0.2857,
+        0.2971
+      ],
+      "otsu_mean": 0.2511,
+      "revin_mean": 0.1194,
+      "revin_std": 0.0584,
+      "p1_mean": 0.2548,
+      "p2_mean": 0.2548
+    },
+    "microwave": {
+      "pi_s": 0.0016,
+      "alpha": 0.0,
+      "test_pos": 41,
+      "oracle_mean": 0.1855,
+      "oracle_std": 0.0298,
+      "oracle_all": [
+        0.1567,
+        0.186,
+        0.1751,
+        0.186,
+        0.1705,
+        0.2326,
+        0.124,
+        0.186,
+        0.1567,
+        0.155,
+        0.2171,
+        0.2171,
+        0.2016,
+        0.2016,
+        0.2171
+      ],
+      "otsu_mean": 0.1763,
+      "revin_mean": 0.001,
+      "revin_std": 0.004,
+      "p1_mean": 0.1084,
+      "p2_mean": 0.1788
+    }
+  }
+}

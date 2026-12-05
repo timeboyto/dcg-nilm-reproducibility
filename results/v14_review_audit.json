@@ -1,0 +1,646 @@
+{
+  "purpose": "V14 review audit (zero training; V9-identical scores/index)",
+  "protocol": {
+    "W": 599,
+    "DS": 3,
+    "source_step": 10,
+    "target_step": 60,
+    "source_windows": 5000,
+    "cal_frac": 0.2,
+    "source_val_frac": 0.15,
+    "seed_count": 15,
+    "theta_main": 10,
+    "theta_probe": [
+      5,
+      10,
+      20,
+      30
+    ]
+  },
+  "apps": {
+    "fridge": {
+      "pi_s": 0.3908,
+      "alpha_rule": 1.0,
+      "p_on_W": 89.0,
+      "test_events": {
+        "n_events": 923,
+        "n_pos_windows": 3589,
+        "mean_windows_per_event": 3.89,
+        "max_windows_per_event": 15,
+        "effective_independent_units": 923
+      },
+      "nonoverlap_events": {
+        "n_events": 287,
+        "n_pos_windows": 421,
+        "mean_windows_per_event": 1.47,
+        "max_windows_per_event": 5,
+        "effective_independent_units": 287
+      },
+      "theta_sensitivity": {
+        "5": {
+          "pi_s": 0.3913,
+          "branch_alpha1": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "P1": 0.365,
+          "P2": 0.7066,
+          "branch_alpha1_frac": 1.0
+        },
+        "10": {
+          "pi_s": 0.3908,
+          "branch_alpha1": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "P1": 0.3638,
+          "P2": 0.7062,
+          "branch_alpha1_frac": 1.0
+        },
+        "20": {
+          "pi_s": 0.3873,
+          "branch_alpha1": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "P1": 0.3602,
+          "P2": 0.7058,
+          "branch_alpha1_frac": 1.0
+        },
+        "30": {
+          "pi_s": 0.3873,
+          "branch_alpha1": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "P1": 0.3602,
+          "P2": 0.7058,
+          "branch_alpha1_frac": 1.0
+        }
+      },
+      "oracle_gate": {
+        "per_combo": {
+          "s0_gmm": 0.3638,
+          "s0_q99": 0.0215,
+          "s1_gmm": 0.7062,
+          "s1_q99": 0.0235
+        },
+        "oracle": "s1_gmm",
+        "oracle_f1": 0.7062,
+        "rule_f1": 0.7062,
+        "gap": 0.0,
+        "rule_equals_oracle": true,
+        "note": "post-hoc on 3 devices with target labels; upper bound only"
+      },
+      "energy": {
+        "E_P1": {
+          "mean": 0.2626,
+          "std": 0.035
+        },
+        "E_P2": {
+          "mean": 0.1646,
+          "std": 0.041
+        },
+        "E_reg_P1": {
+          "mean": 1.2677,
+          "std": 0.0542
+        },
+        "E_reg_P2": {
+          "mean": 1.1757,
+          "std": 0.0583
+        }
+      },
+      "block_boot": {
+        "mean": 0.3424,
+        "ci95": [
+          0.3354,
+          0.35
+        ],
+        "n_blocks": 50,
+        "n_boot": 2000
+      },
+      "nonoverlap_abs": {
+        "P1_mean": 0.3369,
+        "P2_mean": 0.693,
+        "P2_CI": {
+          "mean": 0.693,
+          "ci95": [
+            0.6887,
+            0.6973
+          ]
+        },
+        "P1_CI": {
+          "mean": 0.3369,
+          "ci95": [
+            0.3328,
+            0.3413
+          ]
+        }
+      },
+      "seed_f1": {
+        "P1": [
+          0.3592,
+          0.364,
+          0.3648,
+          0.3623,
+          0.3608,
+          0.3563,
+          0.3744,
+          0.3694,
+          0.3622,
+          0.3592,
+          0.3613,
+          0.3682,
+          0.3586,
+          0.3694,
+          0.3664
+        ],
+        "P2": [
+          0.7098,
+          0.6921,
+          0.7143,
+          0.7263,
+          0.6974,
+          0.7197,
+          0.6974,
+          0.6971,
+          0.7226,
+          0.6987,
+          0.6828,
+          0.7129,
+          0.7031,
+          0.724,
+          0.6948
+        ]
+      }
+    },
+    "washer": {
+      "pi_s": 0.0391,
+      "alpha_rule": 0.0,
+      "p_on_W": 102.0,
+      "test_events": {
+        "n_events": 50,
+        "n_pos_windows": 362,
+        "mean_windows_per_event": 7.24,
+        "max_windows_per_event": 23,
+        "effective_independent_units": 50
+      },
+      "nonoverlap_events": {
+        "n_events": 32,
+        "n_pos_windows": 41,
+        "mean_windows_per_event": 1.28,
+        "max_windows_per_event": 3,
+        "effective_independent_units": 32
+      },
+      "theta_sensitivity": {
+        "5": {
+          "pi_s": 0.0405,
+          "branch_alpha1": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "P1": 0.2472,
+          "P2": 0.2472,
+          "branch_alpha1_frac": 0.0
+        },
+        "10": {
+          "pi_s": 0.0391,
+          "branch_alpha1": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "P1": 0.2548,
+          "P2": 0.2548,
+          "branch_alpha1_frac": 0.0
+        },
+        "20": {
+          "pi_s": 0.0351,
+          "branch_alpha1": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "P1": 0.2656,
+          "P2": 0.2656,
+          "branch_alpha1_frac": 0.0
+        },
+        "30": {
+          "pi_s": 0.0311,
+          "branch_alpha1": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "P1": 0.2784,
+          "P2": 0.2784,
+          "branch_alpha1_frac": 0.0
+        }
+      },
+      "oracle_gate": {
+        "per_combo": {
+          "s0_gmm": 0.2548,
+          "s0_q99": 0.1804,
+          "s1_gmm": 0.0991,
+          "s1_q99": 0.0388
+        },
+        "oracle": "s0_gmm",
+        "oracle_f1": 0.2548,
+        "rule_f1": 0.2548,
+        "gap": 0.0,
+        "rule_equals_oracle": true,
+        "note": "post-hoc on 3 devices with target labels; upper bound only"
+      },
+      "energy": {
+        "E_P1": {
+          "mean": 0.8388,
+          "std": 0.0053
+        },
+        "E_P2": {
+          "mean": 0.8388,
+          "std": 0.0053
+        },
+        "E_reg_P1": {
+          "mean": 1.8213,
+          "std": 0.4121
+        },
+        "E_reg_P2": {
+          "mean": 1.8213,
+          "std": 0.4121
+        }
+      },
+      "block_boot": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_blocks": 50,
+        "n_boot": 2000
+      },
+      "nonoverlap_abs": {
+        "P1_mean": 0.2399,
+        "P2_mean": 0.2399,
+        "P2_CI": {
+          "mean": 0.2399,
+          "ci95": [
+            0.2376,
+            0.2424
+          ]
+        },
+        "P1_CI": {
+          "mean": 0.2399,
+          "ci95": [
+            0.2376,
+            0.2424
+          ]
+        }
+      },
+      "seed_f1": {
+        "P1": [
+          0.2573,
+          0.261,
+          0.2497,
+          0.258,
+          0.25,
+          0.2562,
+          0.2489,
+          0.2482,
+          0.2569,
+          0.265,
+          0.2588,
+          0.2504,
+          0.251,
+          0.25,
+          0.2601
+        ],
+        "P2": [
+          0.2573,
+          0.261,
+          0.2497,
+          0.258,
+          0.25,
+          0.2562,
+          0.2489,
+          0.2482,
+          0.2569,
+          0.265,
+          0.2588,
+          0.2504,
+          0.251,
+          0.25,
+          0.2601
+        ]
+      }
+    },
+    "microwave": {
+      "pi_s": 0.0016,
+      "alpha_rule": 0.0,
+      "p_on_W": 1532.0,
+      "test_events": {
+        "n_events": 26,
+        "n_pos_windows": 41,
+        "mean_windows_per_event": 1.58,
+        "max_windows_per_event": 4,
+        "effective_independent_units": 26
+      },
+      "nonoverlap_events": {
+        "n_events": 2,
+        "n_pos_windows": 2,
+        "mean_windows_per_event": 1.0,
+        "max_windows_per_event": 1,
+        "effective_independent_units": 2
+      },
+      "theta_sensitivity": {
+        "5": {
+          "pi_s": 0.0016,
+          "branch_alpha1": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "P1": 0.1067,
+          "P2": 0.1795,
+          "branch_alpha1_frac": 0.0
+        },
+        "10": {
+          "pi_s": 0.0016,
+          "branch_alpha1": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "P1": 0.1084,
+          "P2": 0.1788,
+          "branch_alpha1_frac": 0.0
+        },
+        "20": {
+          "pi_s": 0.0014,
+          "branch_alpha1": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "P1": 0.0932,
+          "P2": 0.1788,
+          "branch_alpha1_frac": 0.0
+        },
+        "30": {
+          "pi_s": 0.0014,
+          "branch_alpha1": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "P1": 0.0808,
+          "P2": 0.1589,
+          "branch_alpha1_frac": 0.0
+        }
+      },
+      "oracle_gate": {
+        "per_combo": {
+          "s0_gmm": 0.1084,
+          "s0_q99": 0.1788,
+          "s1_gmm": 0.0102,
+          "s1_q99": 0.0786
+        },
+        "oracle": "s0_q99",
+        "oracle_f1": 0.1788,
+        "rule_f1": 0.1788,
+        "gap": -0.0,
+        "rule_equals_oracle": false,
+        "note": "post-hoc on 3 devices with target labels; upper bound only"
+      },
+      "energy": {
+        "E_P1": {
+          "mean": 0.4581,
+          "std": 0.214
+        },
+        "E_P2": {
+          "mean": 1.2926,
+          "std": 0.0
+        },
+        "E_reg_P1": {
+          "mean": 87.2886,
+          "std": 31.2638
+        },
+        "E_reg_P2": {
+          "mean": 87.2886,
+          "std": 31.2638
+        }
+      },
+      "block_boot": {
+        "mean": 0.0704,
+        "ci95": [
+          0.0412,
+          0.0996
+        ],
+        "n_blocks": 50,
+        "n_boot": 2000
+      },
+      "nonoverlap_abs": {
+        "P1_mean": 0.0,
+        "P2_mean": 0.0281,
+        "P2_CI": {
+          "mean": 0.0281,
+          "ci95": [
+            0.0,
+            0.0711
+          ]
+        },
+        "P1_CI": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "seed_f1": {
+        "P1": [
+          0.1,
+          0.0364,
+          0.0678,
+          0.0345,
+          0.0702,
+          0.1471,
+          0.1667,
+          0.1071,
+          0.1481,
+          0.0556,
+          0.069,
+          0.1613,
+          0.1127,
+          0.2162,
+          0.1333
+        ],
+        "P2": [
+          0.124,
+          0.186,
+          0.124,
+          0.186,
+          0.1705,
+          0.2326,
+          0.124,
+          0.186,
+          0.1395,
+          0.155,
+          0.2171,
+          0.2171,
+          0.2016,
+          0.2016,
+          0.2171
+        ]
+      }
+    }
+  }
+}

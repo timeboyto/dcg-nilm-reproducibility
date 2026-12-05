@@ -1,0 +1,92 @@
+{
+  "purpose": "V6 independent cross-house confirmation of q-energy tradeoff",
+  "caveat": "REDD constructed aggregate; relative comparison only",
+  "houses": {
+    "house2": {
+      "baseline": {
+        "f1": 0.037,
+        "energy_err": 0.8367
+      },
+      "test_pos": 49,
+      "scan": [
+        {
+          "q": 0.95,
+          "f1": 0.1082,
+          "energy_err": 5.2988,
+          "f1_gain": 0.0712,
+          "energy_ratio": 6.333,
+          "dual_positive": false
+        },
+        {
+          "q": 0.97,
+          "f1": 0.092,
+          "energy_err": 2.8492,
+          "f1_gain": 0.055,
+          "energy_ratio": 3.405,
+          "dual_positive": false
+        },
+        {
+          "q": 0.98,
+          "f1": 0.0958,
+          "energy_err": 1.6245,
+          "f1_gain": 0.0588,
+          "energy_ratio": 1.942,
+          "dual_positive": false
+        },
+        {
+          "q": 0.985,
+          "f1": 0.1,
+          "energy_err": 0.9246,
+          "f1_gain": 0.063,
+          "energy_ratio": 1.105,
+          "dual_positive": false
+        },
+        {
+          "q": 0.99,
+          "f1": 0.0982,
+          "energy_err": 0.3997,
+          "f1_gain": 0.0612,
+          "energy_ratio": 0.478,
+          "dual_positive": true
+        },
+        {
+          "q": 0.992,
+          "f1": 0.0945,
+          "energy_err": 0.0498,
+          "f1_gain": 0.0575,
+          "energy_ratio": 0.06,
+          "dual_positive": true
+        },
+        {
+          "q": 0.995,
+          "f1": 0.0931,
+          "energy_err": 0.3001,
+          "f1_gain": 0.0561,
+          "energy_ratio": 0.359,
+          "dual_positive": true
+        },
+        {
+          "q": 0.997,
+          "f1": 0.0897,
+          "energy_err": 0.4751,
+          "f1_gain": 0.0527,
+          "energy_ratio": 0.568,
+          "dual_positive": true
+        }
+      ],
+      "dual_at_q0995": {
+        "q": 0.995,
+        "f1": 0.0931,
+        "energy_err": 0.3001,
+        "f1_gain": 0.0561,
+        "energy_ratio": 0.359,
+        "dual_positive": true
+      }
+    }
+  },
+  "verdict": {
+    "n_houses_dual_at_0995": 1,
+    "tradeoff_rule_independent": true,
+    "note": ">=1 independent house confirming q=0.995 dual-positive => tradeoff rule not a main-set artifact"
+  }
+}

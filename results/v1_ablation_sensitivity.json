@@ -1,0 +1,417 @@
+{
+  "purpose": "V1 mechanism ablation + sensitivity (pre-registered falsification)",
+  "protocol": {
+    "PI_STAR": 0.1,
+    "Q_STAR": 0.99,
+    "PI_SPARSE": 0.01,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "source": "UK-DALE house1 real aggregate"
+  },
+  "apps": {
+    "fridge": {
+      "pi_s": 0.3908235294117647,
+      "test_pos": 3589,
+      "auc0": 0.4891,
+      "auc1": 0.8359,
+      "ablation_grid_mean": {
+        "R_rule|T_rule": 0.7062,
+        "R_rule|T_allq": 0.0235,
+        "R_rule|T_allg": 0.7062,
+        "R_rule|T_flip": 0.0235,
+        "R_all0|T_rule": 0.3638,
+        "R_all0|T_allq": 0.0215,
+        "R_all0|T_allg": 0.3638,
+        "R_all0|T_flip": 0.0215,
+        "R_all1|T_rule": 0.7062,
+        "R_all1|T_allq": 0.0235,
+        "R_all1|T_allg": 0.7062,
+        "R_all1|T_flip": 0.0235,
+        "R_flip|T_rule": 0.3638,
+        "R_flip|T_allq": 0.0215,
+        "R_flip|T_allg": 0.3638,
+        "R_flip|T_flip": 0.0215
+      },
+      "falsification": {
+        "alpha:R_all0": {
+          "mean_diff": 0.3424,
+          "t_p": 0.0,
+          "w_p": 6.1e-05,
+          "ci95": [
+            0.3353,
+            0.3493
+          ],
+          "n_pos": 15,
+          "n": 15,
+          "sig_bonf": true
+        },
+        "alpha:R_all1": {
+          "mean_diff": 0.0,
+          "t_p": NaN,
+          "w_p": NaN,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_pos": 0,
+          "n": 15,
+          "sig_bonf": false
+        },
+        "alpha:R_flip": {
+          "mean_diff": 0.3424,
+          "t_p": 0.0,
+          "w_p": 6.1e-05,
+          "ci95": [
+            0.3353,
+            0.3493
+          ],
+          "n_pos": 15,
+          "n": 15,
+          "sig_bonf": true
+        },
+        "tau:T_allq": {
+          "mean_diff": 0.6827,
+          "t_p": 0.0,
+          "w_p": 0.000653,
+          "ci95": [
+            0.6763,
+            0.6893
+          ],
+          "n_pos": 15,
+          "n": 15,
+          "sig_bonf": true
+        },
+        "tau:T_allg": {
+          "mean_diff": 0.0,
+          "t_p": NaN,
+          "w_p": NaN,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_pos": 0,
+          "n": 15,
+          "sig_bonf": false
+        },
+        "tau:T_flip": {
+          "mean_diff": 0.6827,
+          "t_p": 0.0,
+          "w_p": 0.000653,
+          "ci95": [
+            0.6763,
+            0.6893
+          ],
+          "n_pos": 15,
+          "n": 15,
+          "sig_bonf": true
+        }
+      },
+      "pi_star_sensitivity": {
+        "0.02": {
+          "alpha1": true,
+          "mean_f1": 0.7062
+        },
+        "0.05": {
+          "alpha1": true,
+          "mean_f1": 0.7062
+        },
+        "0.1": {
+          "alpha1": true,
+          "mean_f1": 0.7062
+        },
+        "0.2": {
+          "alpha1": true,
+          "mean_f1": 0.7062
+        },
+        "0.3": {
+          "alpha1": true,
+          "mean_f1": 0.7062
+        }
+      },
+      "q_sensitivity": {}
+    },
+    "washer": {
+      "pi_s": 0.039058823529411764,
+      "test_pos": 362,
+      "auc0": 0.7392,
+      "auc1": 0.561,
+      "ablation_grid_mean": {
+        "R_rule|T_rule": 0.2548,
+        "R_rule|T_allq": 0.1804,
+        "R_rule|T_allg": 0.2548,
+        "R_rule|T_flip": 0.1804,
+        "R_all0|T_rule": 0.2548,
+        "R_all0|T_allq": 0.1804,
+        "R_all0|T_allg": 0.2548,
+        "R_all0|T_flip": 0.1804,
+        "R_all1|T_rule": 0.0991,
+        "R_all1|T_allq": 0.0388,
+        "R_all1|T_allg": 0.0991,
+        "R_all1|T_flip": 0.0388,
+        "R_flip|T_rule": 0.0991,
+        "R_flip|T_allq": 0.0388,
+        "R_flip|T_allg": 0.0991,
+        "R_flip|T_flip": 0.0388
+      },
+      "falsification": {
+        "alpha:R_all0": {
+          "mean_diff": 0.0,
+          "t_p": NaN,
+          "w_p": NaN,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_pos": 0,
+          "n": 15,
+          "sig_bonf": false
+        },
+        "alpha:R_all1": {
+          "mean_diff": 0.1556,
+          "t_p": 0.0,
+          "w_p": 6.1e-05,
+          "ci95": [
+            0.1489,
+            0.1623
+          ],
+          "n_pos": 15,
+          "n": 15,
+          "sig_bonf": true
+        },
+        "alpha:R_flip": {
+          "mean_diff": 0.1556,
+          "t_p": 0.0,
+          "w_p": 6.1e-05,
+          "ci95": [
+            0.1489,
+            0.1623
+          ],
+          "n_pos": 15,
+          "n": 15,
+          "sig_bonf": true
+        },
+        "tau:T_allq": {
+          "mean_diff": 0.0743,
+          "t_p": 0.0,
+          "w_p": 6.1e-05,
+          "ci95": [
+            0.071,
+            0.0778
+          ],
+          "n_pos": 15,
+          "n": 15,
+          "sig_bonf": true
+        },
+        "tau:T_allg": {
+          "mean_diff": 0.0,
+          "t_p": NaN,
+          "w_p": NaN,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_pos": 0,
+          "n": 15,
+          "sig_bonf": false
+        },
+        "tau:T_flip": {
+          "mean_diff": 0.0743,
+          "t_p": 0.0,
+          "w_p": 6.1e-05,
+          "ci95": [
+            0.071,
+            0.0778
+          ],
+          "n_pos": 15,
+          "n": 15,
+          "sig_bonf": true
+        }
+      },
+      "pi_star_sensitivity": {
+        "0.02": {
+          "alpha1": true,
+          "mean_f1": 0.0991
+        },
+        "0.05": {
+          "alpha1": false,
+          "mean_f1": 0.2548
+        },
+        "0.1": {
+          "alpha1": false,
+          "mean_f1": 0.2548
+        },
+        "0.2": {
+          "alpha1": false,
+          "mean_f1": 0.2548
+        },
+        "0.3": {
+          "alpha1": false,
+          "mean_f1": 0.2548
+        }
+      },
+      "q_sensitivity": {}
+    },
+    "microwave": {
+      "pi_s": 0.0016470588235294118,
+      "test_pos": 41,
+      "auc0": 0.7735,
+      "auc1": 0.9008,
+      "ablation_grid_mean": {
+        "R_rule|T_rule": 0.1788,
+        "R_rule|T_allq": 0.1788,
+        "R_rule|T_allg": 0.1084,
+        "R_rule|T_flip": 0.1084,
+        "R_all0|T_rule": 0.1788,
+        "R_all0|T_allq": 0.1788,
+        "R_all0|T_allg": 0.1084,
+        "R_all0|T_flip": 0.1084,
+        "R_all1|T_rule": 0.0785,
+        "R_all1|T_allq": 0.0785,
+        "R_all1|T_allg": 0.0102,
+        "R_all1|T_flip": 0.0102,
+        "R_flip|T_rule": 0.0785,
+        "R_flip|T_allq": 0.0785,
+        "R_flip|T_allg": 0.0102,
+        "R_flip|T_flip": 0.0102
+      },
+      "falsification": {
+        "alpha:R_all0": {
+          "mean_diff": 0.0,
+          "t_p": NaN,
+          "w_p": NaN,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_pos": 0,
+          "n": 15,
+          "sig_bonf": false
+        },
+        "alpha:R_all1": {
+          "mean_diff": 0.1003,
+          "t_p": 0.0,
+          "w_p": 0.000645,
+          "ci95": [
+            0.0786,
+            0.121
+          ],
+          "n_pos": 15,
+          "n": 15,
+          "sig_bonf": true
+        },
+        "alpha:R_flip": {
+          "mean_diff": 0.1003,
+          "t_p": 0.0,
+          "w_p": 0.000645,
+          "ci95": [
+            0.0786,
+            0.121
+          ],
+          "n_pos": 15,
+          "n": 15,
+          "sig_bonf": true
+        },
+        "tau:T_allq": {
+          "mean_diff": 0.0,
+          "t_p": NaN,
+          "w_p": NaN,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_pos": 0,
+          "n": 15,
+          "sig_bonf": false
+        },
+        "tau:T_allg": {
+          "mean_diff": 0.0704,
+          "t_p": 0.000453,
+          "w_p": 0.00116,
+          "ci95": [
+            0.0401,
+            0.0995
+          ],
+          "n_pos": 12,
+          "n": 15,
+          "sig_bonf": true
+        },
+        "tau:T_flip": {
+          "mean_diff": 0.0704,
+          "t_p": 0.000453,
+          "w_p": 0.00116,
+          "ci95": [
+            0.0401,
+            0.0995
+          ],
+          "n_pos": 12,
+          "n": 15,
+          "sig_bonf": true
+        }
+      },
+      "pi_star_sensitivity": {
+        "0.02": {
+          "alpha1": false,
+          "mean_f1": 0.1788
+        },
+        "0.05": {
+          "alpha1": false,
+          "mean_f1": 0.1788
+        },
+        "0.1": {
+          "alpha1": false,
+          "mean_f1": 0.1788
+        },
+        "0.2": {
+          "alpha1": false,
+          "mean_f1": 0.1788
+        },
+        "0.3": {
+          "alpha1": false,
+          "mean_f1": 0.1788
+        }
+      },
+      "q_sensitivity": {
+        "0.95": 0.1053,
+        "0.97": 0.1276,
+        "0.98": 0.1536,
+        "0.99": 0.1788,
+        "0.995": 0.1427
+      }
+    }
+  },
+  "verdict": {
+    "per_app": {
+      "fridge": {
+        "alpha_necessary": true,
+        "tau_necessary": true
+      },
+      "washer": {
+        "alpha_necessary": true,
+        "tau_necessary": true
+      },
+      "microwave": {
+        "alpha_necessary": true,
+        "tau_necessary": true
+      }
+    },
+    "n_alpha_necessary": 3,
+    "n_tau_necessary": 3,
+    "mechanism_attribution_supported": true,
+    "note": "需>=2设备同时证伪失败(alpha_flip与tau_flip显著更差)才算机制归因成立"
+  }
+}

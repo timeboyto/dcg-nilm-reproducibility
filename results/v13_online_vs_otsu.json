@@ -1,0 +1,191 @@
+{
+  "purpose": "V13 online-vs-Otsu paired test (final closure, zero training)",
+  "protocol": {
+    "same_15_seeds_as_V9": true,
+    "independent_sample": false,
+    "exploratory": true,
+    "otsu_on": "calibration scores, rule-selected representation",
+    "bonf_alpha": 0.016666666666666666
+  },
+  "apps": {
+    "fridge": {
+      "pi_s": 0.3908,
+      "alpha": 1.0,
+      "test_pos": 3589,
+      "otsu_f1_mean": 0.6973,
+      "otsu_f1": [
+        0.6963,
+        0.6614,
+        0.7148,
+        0.7449,
+        0.6432,
+        0.7,
+        0.6853,
+        0.6973,
+        0.7387,
+        0.7013,
+        0.6681,
+        0.697,
+        0.6782,
+        0.7401,
+        0.6923
+      ],
+      "vs_otsu": {
+        "online_cal_only": {
+          "mean_diff": -0.6817,
+          "n_pos": 0,
+          "n": 15,
+          "ci95": [
+            -0.6965,
+            -0.6676
+          ],
+          "p_exact": 6.1e-05,
+          "sig_bonf": false
+        },
+        "online_full_history": {
+          "mean_diff": -0.6764,
+          "n_pos": 0,
+          "n": 15,
+          "ci95": [
+            -0.6913,
+            -0.6626
+          ],
+          "p_exact": 6.1e-05,
+          "sig_bonf": false
+        },
+        "online_window_1000": {
+          "mean_diff": -0.6794,
+          "n_pos": 0,
+          "n": 15,
+          "ci95": [
+            -0.6942,
+            -0.6653
+          ],
+          "p_exact": 6.1e-05,
+          "sig_bonf": false
+        }
+      }
+    },
+    "washer": {
+      "pi_s": 0.0391,
+      "alpha": 0.0,
+      "test_pos": 362,
+      "otsu_f1_mean": 0.2511,
+      "otsu_f1": [
+        0.25,
+        0.2603,
+        0.255,
+        0.2564,
+        0.2514,
+        0.2582,
+        0.2482,
+        0.2452,
+        0.2464,
+        0.2555,
+        0.2463,
+        0.2474,
+        0.2453,
+        0.2471,
+        0.2536
+      ],
+      "vs_otsu": {
+        "online_cal_only": {
+          "mean_diff": -0.068,
+          "n_pos": 0,
+          "n": 15,
+          "ci95": [
+            -0.0734,
+            -0.063
+          ],
+          "p_exact": 6.1e-05,
+          "sig_bonf": false
+        },
+        "online_full_history": {
+          "mean_diff": -0.0619,
+          "n_pos": 0,
+          "n": 15,
+          "ci95": [
+            -0.0656,
+            -0.0582
+          ],
+          "p_exact": 6.1e-05,
+          "sig_bonf": false
+        },
+        "online_window_1000": {
+          "mean_diff": -0.0677,
+          "n_pos": 0,
+          "n": 15,
+          "ci95": [
+            -0.0722,
+            -0.0635
+          ],
+          "p_exact": 6.1e-05,
+          "sig_bonf": false
+        }
+      }
+    },
+    "microwave": {
+      "pi_s": 0.0016,
+      "alpha": 0.0,
+      "test_pos": 41,
+      "otsu_f1_mean": 0.1763,
+      "otsu_f1": [
+        0.1491,
+        0.2,
+        0.186,
+        0.1233,
+        0.1818,
+        0.2314,
+        0.0892,
+        0.1315,
+        0.1655,
+        0.1113,
+        0.2205,
+        0.2188,
+        0.1831,
+        0.2364,
+        0.2159
+      ],
+      "vs_otsu": {
+        "online_cal_only": {
+          "mean_diff": -0.0026,
+          "n_pos": 6,
+          "n": 15,
+          "ci95": [
+            -0.0212,
+            0.0186
+          ],
+          "p_exact": 0.8059082,
+          "sig_bonf": false
+        },
+        "online_full_history": {
+          "mean_diff": 0.0023,
+          "n_pos": 7,
+          "n": 15,
+          "ci95": [
+            -0.0134,
+            0.0194
+          ],
+          "p_exact": 0.7851562,
+          "sig_bonf": false
+        },
+        "online_window_1000": {
+          "mean_diff": 0.0039,
+          "n_pos": 6,
+          "n": 15,
+          "ci95": [
+            -0.0113,
+            0.0215
+          ],
+          "p_exact": 0.6498413,
+          "sig_bonf": false
+        }
+      }
+    }
+  },
+  "verdict": {
+    "online_beats_otsu_on_sparse": false,
+    "criterion": "microwave online-vs-Otsu: mean_diff>0 & >=12/15 & Bonferroni-significant",
+    "interpretation": "GO -> threshold branch has gain over Otsu; NOGO -> contribution重心移到表示层"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "purpose": "V5 q-F1/energy tradeoff for sparse appliance",
+  "baseline": {
+    "f1": 0.1084,
+    "energy_err": 0.4581,
+    "p_on": 1532.0
+  },
+  "scan": [
+    {
+      "q": 0.95,
+      "f1": 0.1053,
+      "precision": 0.0576,
+      "recall": 0.6163,
+      "energy_err": 10.4372,
+      "f1_gain": -0.0031,
+      "energy_ratio": 22.784,
+      "dual_positive": false
+    },
+    {
+      "q": 0.96,
+      "f1": 0.1099,
+      "precision": 0.0613,
+      "recall": 0.5252,
+      "energy_err": 8.1445,
+      "f1_gain": 0.0015,
+      "energy_ratio": 17.779,
+      "dual_positive": false
+    },
+    {
+      "q": 0.97,
+      "f1": 0.1277,
+      "precision": 0.0737,
+      "recall": 0.4748,
+      "energy_err": 5.8779,
+      "f1_gain": 0.0193,
+      "energy_ratio": 12.831,
+      "dual_positive": false
+    },
+    {
+      "q": 0.98,
+      "f1": 0.1536,
+      "precision": 0.0947,
+      "recall": 0.4065,
+      "energy_err": 3.5853,
+      "f1_gain": 0.0452,
+      "energy_ratio": 7.826,
+      "dual_positive": false
+    },
+    {
+      "q": 0.985,
+      "f1": 0.1703,
+      "precision": 0.1116,
+      "recall": 0.3593,
+      "energy_err": 2.439,
+      "f1_gain": 0.0619,
+      "energy_ratio": 5.324,
+      "dual_positive": false
+    },
+    {
+      "q": 0.99,
+      "f1": 0.1788,
+      "precision": 0.1311,
+      "recall": 0.2813,
+      "energy_err": 1.2926,
+      "f1_gain": 0.0704,
+      "energy_ratio": 2.822,
+      "dual_positive": false
+    },
+    {
+      "q": 0.992,
+      "f1": 0.1762,
+      "precision": 0.139,
+      "recall": 0.2407,
+      "energy_err": 0.8497,
+      "f1_gain": 0.0678,
+      "energy_ratio": 1.855,
+      "dual_positive": false
+    },
+    {
+      "q": 0.995,
+      "f1": 0.1427,
+      "precision": 0.1379,
+      "recall": 0.148,
+      "energy_err": 0.1463,
+      "f1_gain": 0.0344,
+      "energy_ratio": 0.319,
+      "dual_positive": true
+    },
+    {
+      "q": 0.997,
+      "f1": 0.1078,
+      "precision": 0.1358,
+      "recall": 0.0894,
+      "energy_err": 0.2966,
+      "f1_gain": -0.0005,
+      "energy_ratio": 0.647,
+      "dual_positive": false
+    }
+  ],
+  "verdict": {
+    "any_dual_positive": true,
+    "note": "dual_positive = F1高于P1 且 能量误差不高于P1"
+  }
+}
